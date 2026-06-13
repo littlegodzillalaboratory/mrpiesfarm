@@ -1,5 +1,5 @@
 # Mr. Pie's Farm
 
-[images/logo-day.png]
+[Logo Day](images/logo-day.png)
 
-[images/logo-night.png]
+[Logo Night](images/logo-night.png)
